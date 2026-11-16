@@ -1,0 +1,2 @@
+run,kmesh,E_eV,E_F_eV,m_Mn_x,m_Mn_y,m_Mn_z,tilt_deg,m_W_z,mag_cell_z,d_A,E_VB_K,E_VB_Kp,E_CB_K,E_CB_Kp,gap_K,gap_Kp,dVB_meV,dCB_meV,dKKp_meV,VB_K_minus_EF,nbands,nelect,encut,wall_s,maj_valley,majVB_minus_minVB_meV,soc_minority_eV,VBmin_minus_EF,partner_minus_EF,partner_WTe2_share,t_eV,offset_eV,push_meV,warnings
+pz_clean,18x18x1,-33.77171767,-0.1750,0.0000,0.0000,3.9620,0.00,-0.0250,3.1278,3.1296,0.0088,0.1111,0.6376,0.6108,0.6287,0.4997,-102.23,26.78,-129.01,0.1838,80,51.0,500.0,18953,K',102.23,0.6266,0.1838,-0.0274,0.254,0.1362,0.1551,79.2,
