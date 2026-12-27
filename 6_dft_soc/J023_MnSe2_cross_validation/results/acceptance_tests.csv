@@ -1,0 +1,5 @@
+test,observed_meV_per_Mn,threshold_meV_per_Mn,status
+Mesh_F,0.01298000,0.03,PASS
+Mesh_E0,0.01924000,0.05,PASS
+Smearing_F,0.01359000,0.05,PASS
+Smearing_E0,0.00915000,0.05,PASS

@@ -1,0 +1,3 @@
+stage,mesh,sigma_eV,MAE_F_meV_per_Mn,MAE_E0_meV_per_Mn,estimator_difference_meV_per_Mn
+J023,48,0.01,-0.46506000,-0.47291000,0.00785000
+J023,54,0.02,-0.46445000,-0.48300000,0.01855000
