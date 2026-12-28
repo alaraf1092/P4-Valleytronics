@@ -1,0 +1,16 @@
+X near-EF maximum mismatch: 0.00200000 meV
+X K bands 26-27 separation: 0.43900000 meV
+X Kprime bands 26-27 separation: 0.43900000 meV
+Z near-EF maximum mismatch: 0.00100000 meV
+Z K bands 26-27 separation: 61.40700000 meV
+Z Kprime bands 26-27 separation: 61.40700000 meV
+
+Methodological notes
+Inversion comparison uses energy-ordered bands.
+Self-inverse k-points excluded from mismatch statistics.
+Near-EF window is plus or minus 1 eV.
+Orbital percentages use summed projected charge.
+Individual nearly degenerate bands may mix.
+Band 26-27 separation is distinct from valley splitting.
+Physical orbital correspondence requires further review.
+No spontaneous valley polarization claim is made.
